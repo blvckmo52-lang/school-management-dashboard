@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Briggs Academy - Dashboard</title>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <div class="logo-icon"></div>
+            <span class="brand-name">The Briggs Academy</span>
+        </div>
+        <nav class="nav-links">
+            <a href="index.html" class="nav-item active">
+                <i class="fas fa-th-large"></i>
+                <span>Dashboard</span>
+            </a>
+            <a href="teachers.html" class="nav-item">
+                <i class="fas fa-user-tie"></i>
+                <span>Teachers</span>
+            </a>
+            <a href="students.html" class="nav-item">
+                <i class="fas fa-user-graduate"></i>
+                <span>Students</span>
+            </a>
+            <a href="registration-requests.html" class="nav-item">
+                <i class="fas fa-edit"></i>
+                <span>Registration Request</span>
+            </a>
+            <a href="parents.html" class="nav-item">
+                <i class="fas fa-users"></i>
+                <span>Parents</span>
+            </a>
+            <div class="nav-item has-submenu">
+                <div>
+                    <i class="fas fa-chalkboard-teacher"></i>
+                    <span>Classes</span>
+                </div>
+                <i class="fas fa-chevron-down submenu-arrow"></i>
+            </div>
+            <ul class="submenu">
+                <li class="nav-item"><a href="add-class.html" style="color: inherit; text-decoration: none;">Add
+                        Class</a></li>
+                <li class="nav-item"><a href="manage-classes.html" style="color: inherit; text-decoration: none;">Manage
+                        Classes</a></li>
+            </ul>
+
+            <div class="nav-item has-submenu">
+                <div>
+                    <i class="fas fa-calendar-check"></i>
+                    <span>Attendance</span>
+                </div>
+                <i class="fas fa-chevron-down submenu-arrow"></i>
+            </div>
+            <ul class="submenu">
+                <li class="nav-item"><a href="view-attendance.html" style="color: inherit; text-decoration: none;">View
+                        Attendance</a></li>
+                <li class="nav-item"><a href="take-attendance.html" style="color: inherit; text-decoration: none;">Take
+                        Attendance</a></li>
+            </ul>
+
+            <a href="events.html" class="nav-item">
+                <i class="fas fa-calendar-alt"></i>
+                <span>Events</span>
+            </a>
+            <a href="notify.html" class="nav-item">
+                <i class="fas fa-bullhorn"></i>
+                <span>Notify</span>
+            </a>
+            <a href="transport.html" class="nav-item">
+                <i class="fas fa-bus"></i>
+                <span>Transport</span>
+            </a>
+            <div class="nav-item has-submenu">
+                <div>
+                    <i class="fas fa-cog"></i>
+                    <span>General Settings</span>
+                </div>
+                <i class="fas fa-chevron-down submenu-arrow"></i>
+            </div>
+            <ul class="submenu">
+                <li class="nav-item"><a href="school-profile.html" style="color: inherit; text-decoration: none;">School
+                        Profile</a></li>
+                <li class="nav-item"><a href="system-settings.html"
+                        style="color: inherit; text-decoration: none;">System Settings</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+
+    <div class="main-wrapper">
+        <header class="topbar">
+            <div class="quote">
+                "An investment in knowledge pays the best interest."
+            </div>
+            <div class="user-profile" id="userProfile">
+                <div class="user-avatar">
+                    <i class="fas fa-user"></i>
+                </div>
+                <span class="user-name">admin</span>
+                <i class="fas fa-chevron-down" style="font-size: 0.7rem;"></i>
+
+                <div class="profile-dropdown" id="profileDropdown">
+                    <div class="dropdown-item header">Back to wp-admin</div>
+                    <div class="dropdown-item">Change Password</div>
+                    <div class="dropdown-item">Sign out</div>
+                </div>
+            </div>
+        </header>
+
+        <main class="content-area">
+            <h1 class="page-title">Dashboard</h1>
+
+            <section class="stat-cards">
+                <div class="card students">
+                    <div class="card-title">Students</div>
+                    <div class="card-value">9+</div>
+                    <div class="card-icon-bg"><i class="fas fa-user-graduate"></i></div>
+                </div>
+                <div class="card teachers">
+                    <div class="card-title">Teachers</div>
+                    <div class="card-value">1+</div>
+                    <div class="card-icon-bg"><i class="fas fa-user-tie"></i></div>
+                </div>
+                <div class="card parents">
+                    <div class="card-title">Parents</div>
+                    <div class="card-value">8+</div>
+                    <div class="card-icon-bg"><i class="fas fa-users"></i></div>
+                </div>
+                <div class="card classes">
+                    <div class="card-title">Classes</div>
+                    <div class="card-value">11+</div>
+                    <div class="card-icon-bg"><i class="fas fa-chalkboard"></i></div>
+                </div>
+            </section>
+
+            <section class="dashboard-grid">
+                <div class="widget">
+                    <div class="widget-title">
+                        <span>Activities Calendar</span>
+                        <div style="font-size: 0.8rem; color: #888;">
+                            <span style="color: #008eb7;">●</span> Events
+                            <span style="color: #ff6b6b;">●</span> Exams
+                            <span style="color: #2ecc71;">●</span> Holidays
+                        </div>
+                    </div>
+                    <div class="calendar-view">
+                        <!-- Simplified Calendar UI -->
+                        <div
+                            style="display: flex; justify-content: space-between; align-items: center; padding: 10px; border-bottom: 1px solid #f0f0f0;">
+                            <div>
+                                <button style="padding: 5px 10px;">&lt;</button>
+                                <button style="padding: 5px 10px;">Today</button>
+                                <button style="padding: 5px 10px;">&gt;</button>
+                            </div>
+                            <div style="font-weight: bold; text-transform: uppercase;">May 2019</div>
+                            <div>
+                                <button style="padding: 5px 10px;">Month</button>
+                                <button style="padding: 5px 10px;">Week</button>
+                                <button style="padding: 5px 10px;">Day</button>
+                            </div>
+                        </div>
+                        <div class="calendar-grid">
+                            <!-- Header -->
+                            <div
+                                style="text-align: center; padding: 10px; font-size: 0.75rem; color: #888; border-right: 1px solid #f0f0f0; border-bottom: 1px solid #f0f0f0;">
+                                MON</div>
+                            <div
+                                style="text-align: center; padding: 10px; font-size: 0.75rem; color: #888; border-right: 1px solid #f0f0f0; border-bottom: 1px solid #f0f0f0;">
+                                TUE</div>
+                            <div
+                                style="text-align: center; padding: 10px; font-size: 0.75rem; color: #888; border-right: 1px solid #f0f0f0; border-bottom: 1px solid #f0f0f0;">
+                                WED</div>
+                            <div
+                                style="text-align: center; padding: 10px; font-size: 0.75rem; color: #888; border-right: 1px solid #f0f0f0; border-bottom: 1px solid #f0f0f0;">
+                                THU</div>
+                            <div
+                                style="text-align: center; padding: 10px; font-size: 0.75rem; color: #888; border-right: 1px solid #f0f0f0; border-bottom: 1px solid #f0f0f0;">
+                                FRI</div>
+                            <div
+                                style="text-align: center; padding: 10px; font-size: 0.75rem; color: #888; border-right: 1px solid #f0f0f0; border-bottom: 1px solid #f0f0f0;">
+                                SAT</div>
+                            <div
+                                style="text-align: center; padding: 10px; font-size: 0.75rem; color: #888; border-bottom: 1px solid #f0f0f0;">
+                                SUN</div>
+
+                            <!-- First Row -->
+                            <div class="calendar-cell">
+                                <div class="date-num">29</div>
+                            </div>
+                            <div class="calendar-cell">
+                                <div class="date-num">30</div>
+                            </div>
+                            <div class="calendar-cell">
+                                <div class="date-num">1</div>
+                            </div>
+                            <div class="calendar-cell">
+                                <div class="date-num">2</div>
+                            </div>
+                            <div class="calendar-cell">
+                                <div class="date-num">3</div>
+                                <div class="event-bar event-exam">Maths Test Surprise</div>
+                            </div>
+                            <div class="calendar-cell">
+                                <div class="date-num">4</div>
+                                <div class="event-bar event-holiday">Weekend leave for cl</div>
+                            </div>
+                            <div class="calendar-cell">
+                                <div class="date-num">5</div>
+                                <div class="event-bar event-holiday">Weekend leave for cl</div>
+                            </div>
+
+                            <!-- Second Row -->
+                            <div class="calendar-cell">
+                                <div class="date-num">6</div>
+                                <div class="event-bar event-holiday">Weekend leave for cl</div>
+                            </div>
+                            <div class="calendar-cell">
+                                <div class="date-num">7</div>
+                            </div>
+                            <div class="calendar-cell">
+                                <div class="date-num">8</div>
+                                <div style="position: absolute; width: 300%; background: #3498db; left: 0; z-index: 10;"
+                                    class="event-bar">11 owrtg3tge</div>
+                            </div>
+                            <div class="calendar-cell">
+                                <div class="date-num">9</div>
+                            </div>
+                            <div class="calendar-cell">
+                                <div class="date-num">10</div>
+                            </div>
+                            <div class="calendar-cell">
+                                <div class="date-num">11</div>
+                                <div class="event-bar event-holiday">Weekend leave for cl</div>
+                            </div>
+                            <div class="calendar-cell">
+                                <div class="date-num">12</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="widget">
+                    <div class="widget-title">Exams</div>
+                    <table class="exams-table">
+                        <thead>
+                            <tr>
+                                <th>Date</th>
+                                <th>Exam</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>05/24/2019 TO 05/31/2019</td>
+                                <td>Test 1234(Std 1)</td>
+                            </tr>
+                            <tr>
+                                <td>05/03/2019 TO 05/03/2019</td>
+                                <td>Maths Test Surprise(Std 1)</td>
+                            </tr>
+                            <tr>
+                                <td>04/25/2019 TO 04/16/2019</td>
+                                <td>Parikshaa(Std 1)</td>
+                            </tr>
+                            <tr>
+                                <td>04/13/2019 TO 04/13/2019</td>
+                                <td>Weekly 2(Std 1)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Briggs Academy - System Settings</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <aside class="sidebar">
+        <!-- Reused Sidebar -->
+        <div class="sidebar-header">
+            <div class="logo-icon"></div>
+            <span class="brand-name">The Briggs Academy</span>
+        </div>
+        <nav class="nav-links">
+            <a href="index.html" class="nav-item"><i class="fas fa-th-large"></i><span>Dashboard</span></a>
+            <!-- ... -->
+            <div class="nav-item has-submenu active">
+                <div><i class="fas fa-cog"></i><span>General Settings</span></div>
+                <i class="fas fa-chevron-up submenu-arrow"></i>
+            </div>
+            <ul class="submenu show">
+                <li class="nav-item"><a href="school-profile.html" style="color: inherit; text-decoration: none;">School
+                        Profile</a></li>
+                <li class="nav-item active"><a href="system-settings.html"
+                        style="color: inherit; text-decoration: none;">System Settings</a></li>
+            </ul>
+        </nav>
+    </aside>
+    <div class="main-wrapper">
+        <header class="topbar">
+            <div class="quote">"An investment in knowledge pays the best interest."</div>
+        </header>
+        <main class="content-area">
+            <h1 class="page-title">System Settings</h1>
+            <div class="widget" style="padding: 30px; max-width: 600px;">
+                <div style="margin-bottom: 20px; display: flex; justify-content: space-between; align-items: center;">
+                    <span>Automatic Attendance SMS</span>
+                    <input type="checkbox" checked>
+                </div>
+                <div style="margin-bottom: 20px; display: flex; justify-content: space-between; align-items: center;">
+                    <span>Enable Parent Portal</span>
+                    <input type="checkbox" checked>
+                </div>
+                <div style="margin-bottom: 20px;">
+                    <label style="display: block; margin-bottom: 8px;">Academic Year</label>
+                    <select style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 4px;">
+                        <option>2025-2026</option>
+                        <option>2024-2025</option>
+                    </select>
+                </div>
+                <button class="btn btn-primary">Save Changes</button>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

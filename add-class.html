@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Briggs Academy - Add Class</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <div class="logo-icon"></div>
+            <span class="brand-name">The Briggs Academy</span>
+        </div>
+        <nav class="nav-links">
+            <a href="index.html" class="nav-item"><i class="fas fa-th-large"></i><span>Dashboard</span></a>
+            <a href="teachers.html" class="nav-item"><i class="fas fa-user-tie"></i><span>Teachers</span></a>
+            <a href="students.html" class="nav-item"><i class="fas fa-user-graduate"></i><span>Students</span></a>
+            <a href="registration-requests.html" class="nav-item"><i class="fas fa-edit"></i><span>Registration
+                    Request</span></a>
+            <a href="parents.html" class="nav-item"><i class="fas fa-users"></i><span>Parents</span></a>
+            <div class="nav-item has-submenu active">
+                <div><i class="fas fa-chalkboard-teacher"></i><span>Classes</span></div>
+                <i class="fas fa-chevron-up submenu-arrow"></i>
+            </div>
+            <ul class="submenu show">
+                <li class="nav-item active"><a href="add-class.html" style="color: inherit; text-decoration: none;">Add
+                        Class</a></li>
+                <li class="nav-item"><a href="manage-classes.html" style="color: inherit; text-decoration: none;">Manage
+                        Classes</a></li>
+            </ul>
+        </nav>
+    </aside>
+    <div class="main-wrapper">
+        <header class="topbar">
+            <div class="quote">"An investment in knowledge pays the best interest."</div>
+        </header>
+        <main class="content-area">
+            <h1 class="page-title">Add New Class</h1>
+            <div class="widget" style="padding: 30px; max-width: 700px;">
+                <form>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 20px;">
+                        <div>
+                            <label style="display: block; margin-bottom: 8px;">Class Name</label>
+                            <input type="text"
+                                style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 4px;"
+                                placeholder="e.g. Std 10">
+                        </div>
+                        <div>
+                            <label style="display: block; margin-bottom: 8px;">Section</label>
+                            <input type="text"
+                                style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 4px;"
+                                placeholder="e.g. A">
+                        </div>
+                    </div>
+                    <div style="margin-bottom: 20px;">
+                        <label style="display: block; margin-bottom: 8px;">Class Teacher</label>
+                        <select style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 4px;">
+                            <option>John Smith</option>
+                            <option>Sarah Wilson</option>
+                            <option>Michael Brown</option>
+                        </select>
+                    </div>
+                    <button type="button" class="btn btn-primary">Create Class</button>
+                </form>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Briggs Academy - Manage Classes</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <aside class="sidebar">
+        <!-- Sidebar content reused -->
+        <div class="sidebar-header">
+            <div class="logo-icon"></div>
+            <span class="brand-name">The Briggs Academy</span>
+        </div>
+        <nav class="nav-links">
+            <a href="index.html" class="nav-item">
+                <i class="fas fa-th-large"></i>
+                <span>Dashboard</span>
+            </a>
+            <a href="teachers.html" class="nav-item">
+                <i class="fas fa-user-tie"></i>
+                <span>Teachers</span>
+            </a>
+            <!-- ... -->
+            <div class="nav-item has-submenu active">
+                <div>
+                    <i class="fas fa-chalkboard-teacher"></i>
+                    <span>Classes</span>
+                </div>
+                <i class="fas fa-chevron-up submenu-arrow"></i>
+            </div>
+            <ul class="submenu show">
+                <li class="nav-item"><a href="add-class.html" style="color: inherit; text-decoration: none;">Add
+                        Class</a></li>
+                <li class="nav-item active"><a href="manage-classes.html"
+                        style="color: inherit; text-decoration: none;">Manage Classes</a></li>
+            </ul>
+            <!-- ... -->
+        </nav>
+    </aside>
+
+    <div class="main-wrapper">
+        <header class="topbar">
+            <!-- Topbar content reused -->
+            <div class="quote">"An investment in knowledge pays the best interest."</div>
+            <div class="user-profile" id="userProfile">
+                <div class="user-avatar"><i class="fas fa-user"></i></div>
+                <span class="user-name">admin</span>
+                <i class="fas fa-chevron-down" style="font-size: 0.7rem;"></i>
+                <div class="profile-dropdown" id="profileDropdown">
+                    <div class="dropdown-item header">Back to wp-admin</div>
+                    <div class="dropdown-item">Change Password</div>
+                    <div class="dropdown-item">Sign out</div>
+                </div>
+            </div>
+        </header>
+
+        <main class="content-area">
+            <h1 class="page-title">Manage Classes</h1>
+
+            <div class="data-table-container">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Class Name</th>
+                            <th>Section</th>
+                            <th>Teacher</th>
+                            <th>No. of Students</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Std 10</td>
+                            <td>A</td>
+                            <td>John Smith</td>
+                            <td>45</td>
+                            <td class="action-btns">
+                                <div class="action-btn"><i class="fas fa-edit"></i></div>
+                                <div class="action-btn"><i class="fas fa-trash"></i></div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Std 9</td>
+                            <td>B</td>
+                            <td>Sarah Wilson</td>
+                            <td>38</td>
+                            <td class="action-btns">
+                                <div class="action-btn"><i class="fas fa-edit"></i></div>
+                                <div class="action-btn"><i class="fas fa-trash"></i></div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

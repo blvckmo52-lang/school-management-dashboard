@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Briggs Academy - Take Attendance</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <aside class="sidebar">
+        <!-- Sidebar content reused -->
+        <div class="sidebar-header">
+            <div class="logo-icon"></div>
+            <span class="brand-name">The Briggs Academy</span>
+        </div>
+        <nav class="nav-links">
+            <a href="index.html" class="nav-item">
+                <i class="fas fa-th-large"></i>
+                <span>Dashboard</span>
+            </a>
+            <!-- ... -->
+            <div class="nav-item has-submenu active">
+                <div>
+                    <i class="fas fa-calendar-check"></i>
+                    <span>Attendance</span>
+                </div>
+                <i class="fas fa-chevron-up submenu-arrow"></i>
+            </div>
+            <ul class="submenu show">
+                <li class="nav-item"><a href="view-attendance.html" style="color: inherit; text-decoration: none;">View
+                        Attendance</a></li>
+                <li class="nav-item active"><a href="take-attendance.html"
+                        style="color: inherit; text-decoration: none;">Take Attendance</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <div class="main-wrapper">
+        <header class="topbar">
+            <!-- Topbar content reused -->
+            <div class="quote">"An investment in knowledge pays the best interest."</div>
+            <div class="user-profile" id="userProfile">
+                <div class="user-avatar"><i class="fas fa-user"></i></div>
+                <span class="user-name">admin</span>
+                <i class="fas fa-chevron-down" style="font-size: 0.7rem;"></i>
+                <div class="profile-dropdown" id="profileDropdown">
+                    <div class="dropdown-item header">Back to wp-admin</div>
+                    <div class="dropdown-item">Change Password</div>
+                    <div class="dropdown-item">Sign out</div>
+                </div>
+            </div>
+        </header>
+
+        <main class="content-area">
+            <h1 class="page-title">Take Attendance</h1>
+
+            <div class="widget" style="margin-bottom: 25px; padding: 30px;">
+                <form style="display: flex; gap: 20px; align-items: flex-end;">
+                    <div style="flex: 1;">
+                        <label style="display: block; margin-bottom: 8px; font-size: 0.85rem; color: #888;">Select
+                            Class</label>
+                        <select style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 4px;">
+                            <option>Std 10A</option>
+                            <option>Std 9B</option>
+                        </select>
+                    </div>
+                    <div style="flex: 1;">
+                        <label style="display: block; margin-bottom: 8px; font-size: 0.85rem; color: #888;">Select
+                            Date</label>
+                        <input type="date"
+                            style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 4px;"
+                            value="2026-01-16">
+                    </div>
+                    <button type="button" class="btn btn-primary" style="height: 42px;">Load Students</button>
+                </form>
+            </div>
+
+            <div class="data-table-container">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Roll No</th>
+                            <th>Student Name</th>
+                            <th>Attendance</th>
+                            <th>Note</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>101</td>
+                            <td>Alice Johnson</td>
+                            <td>
+                                <input type="radio" name="att_101" checked> P
+                                <input type="radio" name="att_101" style="margin-left: 10px;"> A
+                                <input type="radio" name="att_101" style="margin-left: 10px;"> L
+                            </td>
+                            <td><input type="text" style="width: 100%; padding: 5px; border: 1px solid #eee;"
+                                    placeholder="..."></td>
+                        </tr>
+                        <tr>
+                            <td>102</td>
+                            <td>David Miller</td>
+                            <td>
+                                <input type="radio" name="att_102" checked> P
+                                <input type="radio" name="att_102" style="margin-left: 10px;"> A
+                                <input type="radio" name="att_102" style="margin-left: 10px;"> L
+                            </td>
+                            <td><input type="text" style="width: 100%; padding: 5px; border: 1px solid #eee;"
+                                    placeholder="..."></td>
+                        </tr>
+                    </tbody>
+                </table>
+                <div style="margin-top: 20px; display: flex; justify-content: flex-end;">
+                    <button class="btn btn-primary">Save Attendance</button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

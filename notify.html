@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Briggs Academy - Notify</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <div class="logo-icon"></div>
+            <span class="brand-name">The Briggs Academy</span>
+        </div>
+        <nav class="nav-links">
+            <a href="index.html" class="nav-item"><i class="fas fa-th-large"></i><span>Dashboard</span></a>
+            <a href="notify.html" class="nav-item active"><i class="fas fa-bullhorn"></i><span>Notify</span></a>
+            <!-- ... -->
+        </nav>
+    </aside>
+    <div class="main-wrapper">
+        <header class="topbar">
+            <div class="quote">"An investment in knowledge pays the best interest."</div>
+        </header>
+        <main class="content-area">
+            <h1 class="page-title">Send Notification</h1>
+            <div class="widget" style="padding: 30px; max-width: 600px;">
+                <form>
+                    <div style="margin-bottom: 20px;">
+                        <label style="display: block; margin-bottom: 8px;">Recipients</label>
+                        <select style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 4px;">
+                            <option>All Teachers</option>
+                            <option>All Parents</option>
+                            <option>Specific Class</option>
+                        </select>
+                    </div>
+                    <div style="margin-bottom: 20px;">
+                        <label style="display: block; margin-bottom: 8px;">Message Title</label>
+                        <input type="text"
+                            style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 4px;"
+                            placeholder="Enter title...">
+                    </div>
+                    <div style="margin-bottom: 20px;">
+                        <label style="display: block; margin-bottom: 8px;">Message Body</label>
+                        <textarea
+                            style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 4px; height: 120px;"
+                            placeholder="Type your message..."></textarea>
+                    </div>
+                    <button type="button" class="btn btn-primary">Send Notification</button>
+                </form>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
