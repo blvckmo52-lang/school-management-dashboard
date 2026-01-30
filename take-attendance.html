@@ -12,22 +12,11 @@
 <body>
 
     <aside class="sidebar">
-        <!-- Sidebar content reused -->
-        <div class="sidebar-header">
-            <div class="logo-icon"></div>
-            <span class="brand-name">The Briggs Academy</span>
-        </div>
+        <!-- Dashboard Navigation ... -->
         <nav class="nav-links">
-            <a href="index.html" class="nav-item">
-                <i class="fas fa-th-large"></i>
-                <span>Dashboard</span>
-            </a>
-            <!-- ... -->
+            <!-- Sidebar logic for active attendance menu -->
             <div class="nav-item has-submenu active">
-                <div>
-                    <i class="fas fa-calendar-check"></i>
-                    <span>Attendance</span>
-                </div>
+                <div><i class="fas fa-calendar-check"></i><span>Attendance</span></div>
                 <i class="fas fa-chevron-up submenu-arrow"></i>
             </div>
             <ul class="submenu show">
@@ -41,23 +30,14 @@
 
     <div class="main-wrapper">
         <header class="topbar">
-            <!-- Topbar content reused -->
             <div class="quote">"An investment in knowledge pays the best interest."</div>
-            <div class="user-profile" id="userProfile">
-                <div class="user-avatar"><i class="fas fa-user"></i></div>
-                <span class="user-name">admin</span>
-                <i class="fas fa-chevron-down" style="font-size: 0.7rem;"></i>
-                <div class="profile-dropdown" id="profileDropdown">
-                    <div class="dropdown-item header">Back to wp-admin</div>
-                    <div class="dropdown-item">Change Password</div>
-                    <div class="dropdown-item">Sign out</div>
-                </div>
-            </div>
+            <!-- ... -->
         </header>
 
         <main class="content-area">
             <h1 class="page-title">Take Attendance</h1>
 
+            <!-- FORM: Select Class and Date to load targeted student list -->
             <div class="widget" style="margin-bottom: 25px; padding: 30px;">
                 <form style="display: flex; gap: 20px; align-items: flex-end;">
                     <div style="flex: 1;">
@@ -79,13 +59,14 @@
                 </form>
             </div>
 
+            <!-- ATTENDANCE TABLE: Interface for marking P/A/L status -->
             <div class="data-table-container">
                 <table class="data-table">
                     <thead>
                         <tr>
                             <th>Roll No</th>
                             <th>Student Name</th>
-                            <th>Attendance</th>
+                            <th>Attendance Status (P=Present, A=Absent, L=Leave)</th>
                             <th>Note</th>
                         </tr>
                     </thead>
@@ -94,12 +75,13 @@
                             <td>101</td>
                             <td>Alice Johnson</td>
                             <td>
+                                <!-- Radio buttons grouped by name (att_101) to ensure single selection -->
                                 <input type="radio" name="att_101" checked> P
                                 <input type="radio" name="att_101" style="margin-left: 10px;"> A
                                 <input type="radio" name="att_101" style="margin-left: 10px;"> L
                             </td>
                             <td><input type="text" style="width: 100%; padding: 5px; border: 1px solid #eee;"
-                                    placeholder="..."></td>
+                                    placeholder="Observation..."></td>
                         </tr>
                         <tr>
                             <td>102</td>

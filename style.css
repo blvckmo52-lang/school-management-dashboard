@@ -1,4 +1,10 @@
+/* 
+ * ==========================================
+ * DESIGN SYSTEM & GLOBAL VARIABLES
+ * ==========================================
+ */
 :root {
+    /* Brand Colors */
     --primary-color: #008eb7;
     --sidebar-bg: #ffffff;
     --sidebar-hover: #f5f7f9;
@@ -6,15 +12,20 @@
     --light-text: #8d97ad;
     --bg-color: #eef5f9;
 
+    /* Dashboard Stat Card Colors */
     --card-students: #ff6b6b;
     --card-teachers: #ff9f43;
     --card-parents: #feca57;
     --card-classes: #1dd1a1;
 
+    /* Layout Dimensions */
     --sidebar-width: 250px;
     --topbar-height: 60px;
 }
 
+/* 
+ * --- Global Resets & Typography ---
+ */
 * {
     margin: 0;
     padding: 0;
@@ -28,7 +39,11 @@ body {
     min-height: 100vh;
 }
 
-/* Sidebar */
+/* 
+ * ==========================================
+ * SIDEBAR NAVIGATION
+ * ==========================================
+ */
 .sidebar {
     width: var(--sidebar-width);
     background: var(--sidebar-bg);
@@ -36,6 +51,7 @@ body {
     display: flex;
     flex-direction: column;
     position: fixed;
+    /* Keep sidebar fixed on the left */
     height: 100vh;
     z-index: 1000;
 }
@@ -69,8 +85,10 @@ body {
     list-style: none;
     padding: 10px 0;
     overflow-y: auto;
+    /* Enable scrolling if menu is long */
 }
 
+/* Base style for navigation items */
 .nav-item {
     padding: 12px 25px;
     display: flex;
@@ -95,6 +113,7 @@ body {
     background: var(--sidebar-hover);
 }
 
+/* Visual state for the current page */
 .nav-item.active {
     background: var(--sidebar-hover);
     color: var(--primary-color);
@@ -105,6 +124,7 @@ body {
     color: var(--primary-color);
 }
 
+/* Parent container for submenus */
 .has-submenu {
     justify-content: space-between;
 }
@@ -114,6 +134,7 @@ body {
     align-items: center;
 }
 
+/* Submenu container (hidden by default) */
 .submenu {
     display: none;
     background: #fafafa;
@@ -123,23 +144,32 @@ body {
 
 .submenu.show {
     display: block;
+    /* Visible when toggled via JS */
 }
 
 .submenu .nav-item {
     padding-left: 60px;
+    /* Indent sub-items */
     font-size: 0.85rem;
 }
 
 
-/* Main Content */
+/* 
+ * ==========================================
+ * MAIN CONTENT WRAPPER
+ * ==========================================
+ */
 .main-wrapper {
     margin-left: var(--sidebar-width);
+    /* Push content to the right of sidebar */
     flex: 1;
     display: flex;
     flex-direction: column;
 }
 
-/* Top Bar */
+/* 
+ * --- Top Utility Bar ---
+ */
 .topbar {
     height: var(--topbar-height);
     background: var(--primary-color);
@@ -156,6 +186,7 @@ body {
     opacity: 0.9;
 }
 
+/* --- User Profile Section --- */
 .user-profile {
     display: flex;
     align-items: center;
@@ -180,6 +211,7 @@ body {
     font-weight: 500;
 }
 
+/* --- Dropdown Menu for Profile --- */
 .profile-dropdown {
     position: absolute;
     top: 50px;
@@ -189,11 +221,13 @@ body {
     border-radius: 4px;
     width: 180px;
     display: none;
+    /* Hidden by default */
     z-index: 1001;
 }
 
 .profile-dropdown.show {
     display: block;
+    /* Toggled by JavaScript */
 }
 
 .dropdown-item {
@@ -213,7 +247,9 @@ body {
     font-weight: 600;
 }
 
-/* Page Content */
+/* 
+ * --- Page Content Area ---
+ */
 .content-area {
     padding: 25px;
 }
@@ -226,7 +262,13 @@ body {
     font-weight: 600;
 }
 
-/* Stat Cards */
+/* 
+ * ==========================================
+ * DASHBOARD COMPONENTS
+ * ==========================================
+ */
+
+/* --- Statistical Cards Grid --- */
 .stat-cards {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
@@ -247,6 +289,7 @@ body {
 
 .card:hover {
     transform: translateY(-5px);
+    /* Lift effect on hover */
 }
 
 .card-title {
@@ -261,6 +304,7 @@ body {
     font-weight: bold;
 }
 
+/* Translucent large icon in card background */
 .card-icon-bg {
     position: absolute;
     bottom: 10px;
@@ -285,10 +329,11 @@ body {
     background: var(--card-classes);
 }
 
-/* Dashboard Widgets */
+/* --- Dashboard Section Layout --- */
 .dashboard-grid {
     display: grid;
     grid-template-columns: 2fr 1fr;
+    /* Calendar takes 2 parts, Exams take 1 */
     gap: 25px;
 }
 
@@ -309,7 +354,7 @@ body {
     align-items: center;
 }
 
-/* Calendar View */
+/* --- Activities Calendar Styles --- */
 .calendar-view {
     border: 1px solid #f0f0f0;
     display: flex;
@@ -340,6 +385,7 @@ body {
     margin-bottom: 5px;
 }
 
+/* Event color indicators in calendar */
 .event-bar {
     height: 18px;
     font-size: 0.7rem;
@@ -364,7 +410,13 @@ body {
     background: #3498db;
 }
 
-/* Page Header Controls */
+/* 
+ * ==========================================
+ * UTILITY & DATA TABLE STYLES
+ * ==========================================
+ */
+
+/* --- Action Controls (Search, Buttons) --- */
 .page-header-actions {
     display: flex;
     justify-content: space-between;
@@ -394,6 +446,7 @@ body {
     color: #888;
 }
 
+/* Generic Button Styles */
 .btn {
     padding: 10px 20px;
     border-radius: 4px;
@@ -416,7 +469,7 @@ body {
     background: #007699;
 }
 
-/* Data Table Styles */
+/* --- Shared Data Table Components --- */
 .data-table-container {
     background: white;
     border-radius: 8px;
@@ -451,6 +504,7 @@ body {
     background: #f9fbff;
 }
 
+/* Status Badges */
 .badge {
     padding: 4px 8px;
     border-radius: 4px;
@@ -473,6 +527,7 @@ body {
     color: #3498db;
 }
 
+/* Table Action Buttons */
 .action-btns {
     display: flex;
     gap: 10px;

@@ -11,6 +11,7 @@
 
 <body>
 
+    <!-- Sidebar: Navigations to different modules -->
     <aside class="sidebar">
         <div class="sidebar-header">
             <div class="logo-icon"></div>
@@ -37,11 +38,9 @@
                 <i class="fas fa-users"></i>
                 <span>Parents</span>
             </a>
+
             <div class="nav-item has-submenu">
-                <div>
-                    <i class="fas fa-chalkboard-teacher"></i>
-                    <span>Classes</span>
-                </div>
+                <div><i class="fas fa-chalkboard-teacher"></i><span>Classes</span></div>
                 <i class="fas fa-chevron-down submenu-arrow"></i>
             </div>
             <ul class="submenu">
@@ -52,10 +51,7 @@
             </ul>
 
             <div class="nav-item has-submenu">
-                <div>
-                    <i class="fas fa-calendar-check"></i>
-                    <span>Attendance</span>
-                </div>
+                <div><i class="fas fa-calendar-check"></i><span>Attendance</span></div>
                 <i class="fas fa-chevron-down submenu-arrow"></i>
             </div>
             <ul class="submenu">
@@ -65,23 +61,12 @@
                         Attendance</a></li>
             </ul>
 
-            <a href="events.html" class="nav-item">
-                <i class="fas fa-calendar-alt"></i>
-                <span>Events</span>
-            </a>
-            <a href="notify.html" class="nav-item">
-                <i class="fas fa-bullhorn"></i>
-                <span>Notify</span>
-            </a>
-            <a href="transport.html" class="nav-item">
-                <i class="fas fa-bus"></i>
-                <span>Transport</span>
-            </a>
+            <a href="events.html" class="nav-item"><i class="fas fa-calendar-alt"></i><span>Events</span></a>
+            <a href="notify.html" class="nav-item"><i class="fas fa-bullhorn"></i><span>Notify</span></a>
+            <a href="transport.html" class="nav-item"><i class="fas fa-bus"></i><span>Transport</span></a>
+
             <div class="nav-item has-submenu">
-                <div>
-                    <i class="fas fa-cog"></i>
-                    <span>General Settings</span>
-                </div>
+                <div><i class="fas fa-cog"></i><span>General Settings</span></div>
                 <i class="fas fa-chevron-down submenu-arrow"></i>
             </div>
             <ul class="submenu">
@@ -95,16 +80,11 @@
 
     <div class="main-wrapper">
         <header class="topbar">
-            <div class="quote">
-                "An investment in knowledge pays the best interest."
-            </div>
+            <div class="quote">"An investment in knowledge pays the best interest."</div>
             <div class="user-profile" id="userProfile">
-                <div class="user-avatar">
-                    <i class="fas fa-user"></i>
-                </div>
+                <div class="user-avatar"><i class="fas fa-user"></i></div>
                 <span class="user-name">admin</span>
                 <i class="fas fa-chevron-down" style="font-size: 0.7rem;"></i>
-
                 <div class="profile-dropdown" id="profileDropdown">
                     <div class="dropdown-item header">Back to wp-admin</div>
                     <div class="dropdown-item">Change Password</div>
@@ -116,17 +96,18 @@
         <main class="content-area">
             <h1 class="page-title">Students List</h1>
 
+            <!-- Section for searching students and adding new ones -->
             <div class="page-header-actions">
                 <div class="search-box">
                     <i class="fas fa-search"></i>
                     <input type="text" placeholder="Search students...">
                 </div>
                 <button class="btn btn-primary">
-                    <i class="fas fa-plus"></i>
-                    Add New Student
+                    <i class="fas fa-plus"></i> Add New Student
                 </button>
             </div>
 
+            <!-- Table showing student details -->
             <div class="data-table-container">
                 <table class="data-table">
                     <thead>
@@ -147,9 +128,9 @@
                             <td>Female</td>
                             <td>Robert Johnson</td>
                             <td class="action-btns">
-                                <div class="action-btn"><i class="fas fa-eye"></i></div>
-                                <div class="action-btn"><i class="fas fa-edit"></i></div>
-                                <div class="action-btn"><i class="fas fa-trash"></i></div>
+                                <div class="action-btn" title="View Profile"><i class="fas fa-eye"></i></div>
+                                <div class="action-btn" title="Edit Record"><i class="fas fa-edit"></i></div>
+                                <div class="action-btn" title="Delete Student"><i class="fas fa-trash"></i></div>
                             </td>
                         </tr>
                         <tr>
@@ -182,6 +163,7 @@
         </main>
     </div>
 
+    <!-- Page Interaction Scripts -->
     <script src="script.js"></script>
 </body>
 

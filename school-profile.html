@@ -11,14 +11,8 @@
 
 <body>
     <aside class="sidebar">
-        <!-- Reused Sidebar with General Settings Active -->
-        <div class="sidebar-header">
-            <div class="logo-icon"></div>
-            <span class="brand-name">The Briggs Academy</span>
-        </div>
+        <!-- Unified Sidebar ... -->
         <nav class="nav-links">
-            <a href="index.html" class="nav-item"><i class="fas fa-th-large"></i><span>Dashboard</span></a>
-            <!-- ... -->
             <div class="nav-item has-submenu active">
                 <div><i class="fas fa-cog"></i><span>General Settings</span></div>
                 <i class="fas fa-chevron-up submenu-arrow"></i>
@@ -31,18 +25,25 @@
             </ul>
         </nav>
     </aside>
+
     <div class="main-wrapper">
         <header class="topbar">
             <div class="quote">"An investment in knowledge pays the best interest."</div>
         </header>
+
         <main class="content-area">
             <h1 class="page-title">School Profile</h1>
+
+            <!-- PROFILE WIDGET: Interface for updating institutional metadata and branding -->
             <div class="widget" style="padding: 30px; max-width: 800px;">
                 <div style="display: flex; gap: 30px; align-items: flex-start; margin-bottom: 30px;">
+                    <!-- Logo Upload: Visual branding asset management -->
                     <div
                         style="width: 150px; height: 150px; background: #f0f0f0; border: 2px dashed #ddd; border-radius: 8px; display: flex; align-items: center; justify-content: center; color: #888; flex-shrink: 0;">
                         <span>Upload Logo</span>
                     </div>
+
+                    <!-- Identification Details: Key contact and naming attributes -->
                     <div style="flex: 1;">
                         <div style="margin-bottom: 15px;">
                             <label style="display: block; margin-bottom: 5px;">School Name</label>
@@ -58,10 +59,12 @@
                         </div>
                     </div>
                 </div>
+
                 <button class="btn btn-primary">Update Profile</button>
             </div>
         </main>
     </div>
+
     <script src="script.js"></script>
 </body>
 

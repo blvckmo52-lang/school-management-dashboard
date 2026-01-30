@@ -11,27 +11,19 @@
 
 <body>
 
+    <!-- Sidebar: Specific module navigation -->
     <aside class="sidebar">
-        <!-- Sidebar content reused -->
         <div class="sidebar-header">
             <div class="logo-icon"></div>
             <span class="brand-name">The Briggs Academy</span>
         </div>
         <nav class="nav-links">
-            <a href="index.html" class="nav-item">
-                <i class="fas fa-th-large"></i>
-                <span>Dashboard</span>
-            </a>
-            <a href="teachers.html" class="nav-item">
-                <i class="fas fa-user-tie"></i>
-                <span>Teachers</span>
-            </a>
-            <!-- ... -->
+            <a href="index.html" class="nav-item"><i class="fas fa-th-large"></i><span>Dashboard</span></a>
+            <a href="teachers.html" class="nav-item"><i class="fas fa-user-tie"></i><span>Teachers</span></a>
+
+            <!-- Sidebar state for the Classes module -->
             <div class="nav-item has-submenu active">
-                <div>
-                    <i class="fas fa-chalkboard-teacher"></i>
-                    <span>Classes</span>
-                </div>
+                <div><i class="fas fa-chalkboard-teacher"></i><span>Classes</span></div>
                 <i class="fas fa-chevron-up submenu-arrow"></i>
             </div>
             <ul class="submenu show">
@@ -40,29 +32,19 @@
                 <li class="nav-item active"><a href="manage-classes.html"
                         style="color: inherit; text-decoration: none;">Manage Classes</a></li>
             </ul>
-            <!-- ... -->
         </nav>
     </aside>
 
     <div class="main-wrapper">
         <header class="topbar">
-            <!-- Topbar content reused -->
             <div class="quote">"An investment in knowledge pays the best interest."</div>
-            <div class="user-profile" id="userProfile">
-                <div class="user-avatar"><i class="fas fa-user"></i></div>
-                <span class="user-name">admin</span>
-                <i class="fas fa-chevron-down" style="font-size: 0.7rem;"></i>
-                <div class="profile-dropdown" id="profileDropdown">
-                    <div class="dropdown-item header">Back to wp-admin</div>
-                    <div class="dropdown-item">Change Password</div>
-                    <div class="dropdown-item">Sign out</div>
-                </div>
-            </div>
+            <!-- ... User Profile ... -->
         </header>
 
         <main class="content-area">
             <h1 class="page-title">Manage Classes</h1>
 
+            <!-- Grid listing all existing classes and their head teachers -->
             <div class="data-table-container">
                 <table class="data-table">
                     <thead>
@@ -81,8 +63,8 @@
                             <td>John Smith</td>
                             <td>45</td>
                             <td class="action-btns">
-                                <div class="action-btn"><i class="fas fa-edit"></i></div>
-                                <div class="action-btn"><i class="fas fa-trash"></i></div>
+                                <div class="action-btn" title="Edit Class"><i class="fas fa-edit"></i></div>
+                                <div class="action-btn" title="Delete Class"><i class="fas fa-trash"></i></div>
                             </td>
                         </tr>
                         <tr>

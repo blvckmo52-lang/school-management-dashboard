@@ -5,19 +5,25 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>The Briggs Academy - Dashboard</title>
-    <!-- Font Awesome for Icons -->
+    <!-- External Dependencies: Font Awesome for scalable UI icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Style Sheet -->
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+    <!-- 
+        SIDEBAR NAVIGATION 
+        Fixed to the left. Contains branding and all main links.
+    -->
     <aside class="sidebar">
         <div class="sidebar-header">
             <div class="logo-icon"></div>
             <span class="brand-name">The Briggs Academy</span>
         </div>
         <nav class="nav-links">
+            <!-- Active link indicates current page -->
             <a href="index.html" class="nav-item active">
                 <i class="fas fa-th-large"></i>
                 <span>Dashboard</span>
@@ -38,6 +44,8 @@
                 <i class="fas fa-users"></i>
                 <span>Parents</span>
             </a>
+
+            <!-- Dropdown Menu: Classes -->
             <div class="nav-item has-submenu">
                 <div>
                     <i class="fas fa-chalkboard-teacher"></i>
@@ -52,6 +60,7 @@
                         Classes</a></li>
             </ul>
 
+            <!-- Dropdown Menu: Attendance -->
             <div class="nav-item has-submenu">
                 <div>
                     <i class="fas fa-calendar-check"></i>
@@ -78,6 +87,8 @@
                 <i class="fas fa-bus"></i>
                 <span>Transport</span>
             </a>
+
+            <!-- Dropdown Menu: Settings -->
             <div class="nav-item has-submenu">
                 <div>
                     <i class="fas fa-cog"></i>
@@ -95,7 +106,13 @@
     </aside>
 
 
+    <!-- 
+        MAIN CONTENT WRAPPER 
+        Takes up the rest of the screen. Holds the Topbar and scrollable content.
+    -->
     <div class="main-wrapper">
+
+        <!-- TOPBAR: Contains page specific info and user profile -->
         <header class="topbar">
             <div class="quote">
                 "An investment in knowledge pays the best interest."
@@ -107,6 +124,7 @@
                 <span class="user-name">admin</span>
                 <i class="fas fa-chevron-down" style="font-size: 0.7rem;"></i>
 
+                <!-- Profile Dropdown (Toggled by script.js) -->
                 <div class="profile-dropdown" id="profileDropdown">
                     <div class="dropdown-item header">Back to wp-admin</div>
                     <div class="dropdown-item">Change Password</div>
@@ -115,9 +133,11 @@
             </div>
         </header>
 
+        <!-- DASHBOARD CONTENT AREA -->
         <main class="content-area">
             <h1 class="page-title">Dashboard</h1>
 
+            <!-- STATISTICS CARDS: Quick overview of school data -->
             <section class="stat-cards">
                 <div class="card students">
                     <div class="card-title">Students</div>
@@ -141,7 +161,10 @@
                 </div>
             </section>
 
+            <!-- MAIN DASHBOARD GRID: Calendar and Recent Exams -->
             <section class="dashboard-grid">
+
+                <!-- WIDGET: Activities Calendar -->
                 <div class="widget">
                     <div class="widget-title">
                         <span>Activities Calendar</span>
@@ -152,7 +175,7 @@
                         </div>
                     </div>
                     <div class="calendar-view">
-                        <!-- Simplified Calendar UI -->
+                        <!-- Calendar Controls -->
                         <div
                             style="display: flex; justify-content: space-between; align-items: center; padding: 10px; border-bottom: 1px solid #f0f0f0;">
                             <div>
@@ -160,15 +183,17 @@
                                 <button style="padding: 5px 10px;">Today</button>
                                 <button style="padding: 5px 10px;">&gt;</button>
                             </div>
-                            <div style="font-weight: bold; text-transform: uppercase;">May 2019</div>
+                            <div style="font-weight: bold; text-transform: uppercase;">May 2026</div>
                             <div>
                                 <button style="padding: 5px 10px;">Month</button>
                                 <button style="padding: 5px 10px;">Week</button>
                                 <button style="padding: 5px 10px;">Day</button>
                             </div>
                         </div>
+
+                        <!-- 7-column Calendar Grid -->
                         <div class="calendar-grid">
-                            <!-- Header -->
+                            <!-- Weekdays Header -->
                             <div
                                 style="text-align: center; padding: 10px; font-size: 0.75rem; color: #888; border-right: 1px solid #f0f0f0; border-bottom: 1px solid #f0f0f0;">
                                 MON</div>
@@ -191,7 +216,7 @@
                                 style="text-align: center; padding: 10px; font-size: 0.75rem; color: #888; border-bottom: 1px solid #f0f0f0;">
                                 SUN</div>
 
-                            <!-- First Row -->
+                            <!-- Individual Calendar Cells (Showing sample events) -->
                             <div class="calendar-cell">
                                 <div class="date-num">29</div>
                             </div>
@@ -210,25 +235,25 @@
                             </div>
                             <div class="calendar-cell">
                                 <div class="date-num">4</div>
-                                <div class="event-bar event-holiday">Weekend leave for cl</div>
+                                <div class="event-bar event-holiday">Weekend leave</div>
                             </div>
                             <div class="calendar-cell">
                                 <div class="date-num">5</div>
-                                <div class="event-bar event-holiday">Weekend leave for cl</div>
+                                <div class="event-bar event-holiday">Weekend leave</div>
                             </div>
 
-                            <!-- Second Row -->
                             <div class="calendar-cell">
                                 <div class="date-num">6</div>
-                                <div class="event-bar event-holiday">Weekend leave for cl</div>
+                                <div class="event-bar event-holiday">Weekend leave</div>
                             </div>
                             <div class="calendar-cell">
                                 <div class="date-num">7</div>
                             </div>
                             <div class="calendar-cell">
                                 <div class="date-num">8</div>
+                                <!-- Multi-day event spanning multiple columns -->
                                 <div style="position: absolute; width: 300%; background: #3498db; left: 0; z-index: 10;"
-                                    class="event-bar">11 owrtg3tge</div>
+                                    class="event-bar">Annual Sports Meet</div>
                             </div>
                             <div class="calendar-cell">
                                 <div class="date-num">9</div>
@@ -238,7 +263,7 @@
                             </div>
                             <div class="calendar-cell">
                                 <div class="date-num">11</div>
-                                <div class="event-bar event-holiday">Weekend leave for cl</div>
+                                <div class="event-bar event-holiday">Weekend leave</div>
                             </div>
                             <div class="calendar-cell">
                                 <div class="date-num">12</div>
@@ -246,31 +271,33 @@
                         </div>
                     </div>
                 </div>
+
+                <!-- WIDGET: Upcoming Exams List -->
                 <div class="widget">
                     <div class="widget-title">Exams</div>
                     <table class="exams-table">
                         <thead>
                             <tr>
-                                <th>Date</th>
-                                <th>Exam</th>
+                                <th>Date Range</th>
+                                <th>Exam Details</th>
                             </tr>
                         </thead>
                         <tbody>
                             <tr>
-                                <td>05/24/2019 TO 05/31/2019</td>
-                                <td>Test 1234(Std 1)</td>
+                                <td>05/24/2026 TO 05/31/2026</td>
+                                <td>Test 1234 (Std 1)</td>
                             </tr>
                             <tr>
-                                <td>05/03/2019 TO 05/03/2019</td>
-                                <td>Maths Test Surprise(Std 1)</td>
+                                <td>05/03/2026 TO 05/03/2026</td>
+                                <td>Maths Test Surprise (Std 1)</td>
                             </tr>
                             <tr>
-                                <td>04/25/2019 TO 04/16/2019</td>
-                                <td>Parikshaa(Std 1)</td>
+                                <td>04/25/2026 TO 04/16/2026</td>
+                                <td>Parikshaa (Std 1)</td>
                             </tr>
                             <tr>
-                                <td>04/13/2019 TO 04/13/2019</td>
-                                <td>Weekly 2(Std 1)</td>
+                                <td>04/13/2026 TO 04/13/2026</td>
+                                <td>Weekly 2 (Std 1)</td>
                             </tr>
                         </tbody>
                     </table>
@@ -279,6 +306,7 @@
         </main>
     </div>
 
+    <!-- Main Logic for Interactivity -->
     <script src="script.js"></script>
 </body>
 

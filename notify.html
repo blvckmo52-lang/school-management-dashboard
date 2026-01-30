@@ -10,6 +10,7 @@
 </head>
 
 <body>
+    <!-- Sidebar: Navigation highlighting the current module -->
     <aside class="sidebar">
         <div class="sidebar-header">
             <div class="logo-icon"></div>
@@ -21,14 +22,19 @@
             <!-- ... -->
         </nav>
     </aside>
+
     <div class="main-wrapper">
         <header class="topbar">
             <div class="quote">"An investment in knowledge pays the best interest."</div>
         </header>
+
         <main class="content-area">
             <h1 class="page-title">Send Notification</h1>
+
+            <!-- NOTIFICATION FORM: For broadcasting school updates/announcements -->
             <div class="widget" style="padding: 30px; max-width: 600px;">
                 <form>
+                    <!-- Audience Selection -->
                     <div style="margin-bottom: 20px;">
                         <label style="display: block; margin-bottom: 8px;">Recipients</label>
                         <select style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 4px;">
@@ -37,23 +43,29 @@
                             <option>Specific Class</option>
                         </select>
                     </div>
+
+                    <!-- Message Subject -->
                     <div style="margin-bottom: 20px;">
                         <label style="display: block; margin-bottom: 8px;">Message Title</label>
                         <input type="text"
                             style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 4px;"
                             placeholder="Enter title...">
                     </div>
+
+                    <!-- Message content/body -->
                     <div style="margin-bottom: 20px;">
                         <label style="display: block; margin-bottom: 8px;">Message Body</label>
                         <textarea
                             style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 4px; height: 120px;"
                             placeholder="Type your message..."></textarea>
                     </div>
+
                     <button type="button" class="btn btn-primary">Send Notification</button>
                 </form>
             </div>
         </main>
     </div>
+
     <script src="script.js"></script>
 </body>
 
